@@ -1,0 +1,30 @@
+.banner {
+
+  /* Le chemin remonte de 'components' vers 'css' puis vers la racine pour aller dans 'images' */
+  background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("../../images/terrain de tennis.png");
+  
+  /* Pour que l'image couvre tout l'espace sans Ãªtre dÃ©formÃ©e */
+  background-size: cover;
+  
+  /* Pour que l'image reste bien centrÃ©e */
+  background-position: center;
+  
+  /* Un peu de hauteur pour voir l'image */
+  padding: 150px 0;
+  color: white;
+  text-align: center;
+  border-radius: 5px;
+}
+
+
+.banner h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+.banner h2 {
+  font-size: 30px;
+  font-weight: lighter;
+  opacity: 0.8;
+  margin-bottom: 40px;
+}

@@ -1,0 +1,30 @@
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+  width: 300px;          /* Taille fixe pour en avoir 3 par ligne sur grand Ã©cran */
+  text-align: center;    /* Centre le texte et le bouton */
+  display: flex;
+  flex-direction: column; /* Aligne les Ã©lÃ©ments verticalement Ã  l'intÃ©rieur */
+  align-items: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: none;
+}
+
+.card img {
+  width: 100%;           /* L'image s'adapte Ã  la largeur de la carte */
+  height: auto;
+  margin: 15px 0;
+  border-radius: 4px;
+}
+
+.card h3 {
+  margin-top: 0;
+  font-size: 20px;
+}
+.card:hover {
+  transform: translateY(-10px); 
+  box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.2);
+}
